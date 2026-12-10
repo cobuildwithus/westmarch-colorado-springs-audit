@@ -1,0 +1,12 @@
+{
+  "slug": "colorado-springs-audit",
+  "nodeId": "colorado-springs-audit",
+  "title": "Colorado Springs spending audit",
+  "shortLabel": "Colorado Springs audit",
+  "question": "Where does Colorado Springs's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-colorado-springs-audit",
+  "benchmarkToolsSha": null
+}
